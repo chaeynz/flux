@@ -95,7 +95,13 @@ spec:
               - path: /transcode
                 subPath: transcode
     route:
-      app:
+      external:
+        hostnames:
+          - jellyfin.girlfailure.dev
+        parentRefs:
+          - name: envoy-external
+            namespace: network
+      internal:
         hostnames:
           - jellyfin.fem.arpa
         parentRefs:
