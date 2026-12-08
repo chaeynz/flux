@@ -27,7 +27,7 @@ spec:
       main:
         enabled: true
         hostnames:
-          - seerr.fem.arpa
+          - seerr.girlfailure.dev
         parentRefs:
-          - name: envoy-internal
+          - name: envoy-external
             namespace: network
